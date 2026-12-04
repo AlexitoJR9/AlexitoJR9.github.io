@@ -2,7 +2,7 @@
 
 # Álex Jiménez Ruiz
 
-Industrial engineer (BSc and MSc, University of Girona) working at the intersection of **simulation, software and mechanical design**. I like taking products from the model to the real world: digital twins, finite-element simulators, machine design and hands-on prototyping.
+Industrial engineer with a qualifying Master's degree (University of Girona) focused on **industrial installations, project and client management, and automation**. I have diagnosed faults in critical HVAC installations, acted as the technical contact for an international customer and designed heavy industrial machinery.
 
 👉 **Portfolio:** [alexitojr9.github.io](https://alexitojr9.github.io)
 

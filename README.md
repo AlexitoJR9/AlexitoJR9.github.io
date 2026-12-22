@@ -2,33 +2,34 @@
 
 # Álex Jiménez Ruiz
 
-Ingeniero industrial con máster habilitante (Universidad de Girona) centrado en **instalaciones industriales, gestión de proyectos y cliente, y automatización**. He diagnosticado fallos en instalaciones de climatización críticas, he sido el interlocutor técnico de un cliente internacional y he diseñado maquinaria industrial pesada.
+Industrial engineer (Bachelor's and Master's, University of Girona) with over 2 years of experience in **R&D, simulation and mechanical design**. I enjoy taking on complex technical problems: understanding what is happening, modelling it and turning it into a solution that works and can be measured.
 
-👉 **Portafolio:** [alexitojr9.github.io](https://alexitojr9.github.io)
+👉 **Portfolio:** [alexitojr9.github.io](https://alexitojr9.github.io)
 
-## En qué trabajo
+## What I work on
 
-- **Instalaciones y mantenimiento**: climatización industrial, detección y diagnóstico de fallos (FDD), mantenimiento predictivo
-- **Gestión de proyectos**: interlocución con el cliente, calendario, calidad (APQP, FMEA)
-- **Diseño de maquinaria**: CAD, validación por FEM, diseño para fabricación
+- **R&D and simulation**: FEM, CFD, digital twins, validation against real data
+- **Mechanical design**: CAD, FEM analysis, GD&T, design for manufacturing
+- **Programming and data**: Python, MATLAB, Machine Learning, optimisation
+- **Product development**: project management, APQP, FMEA
 
-**Herramientas principales:** AutoCAD · SolidWorks · MATLAB · Simulink · Python · Arduino
+**Main tools:** SolidWorks · Inventor · Ansys · MATLAB · Simulink · Python · C++
 
-## Proyectos destacados
+## Featured projects
 
-| Proyecto | Tipo |
+| Project | Type |
 |---|---|
-| Sistema FDD para unidades de climatización 🏆 | Trabajo de Fin de Máster |
-| Elementos finitos y machine learning aplicados al temple de aluminio | Trabajo de Fin de Grado |
-| AlexSim: de una idea a una empresa | Treball de Recerca (nota de 10, finalista en Blanes 2020) |
-| Diseño y construcción de una cortadora láser CNC | Proyecto personal |
+| FDD system for HVAC units 🏆 | Master's thesis |
+| Finite elements and machine learning applied to aluminium quenching | Bachelor's thesis |
+| AlexSim: from an idea to a company | Research project |
+| Design and build of a CNC laser cutter | Personal project |
 
-Los detalles, imágenes, vídeos y documentos están en el [portafolio](https://alexitojr9.github.io). Algunos proyectos se hicieron para empresas y son confidenciales, así que solo se muestra una pequeña parte.
+Details, images, videos and documents are on the [portfolio site](https://alexitojr9.github.io). Some projects were carried out for companies and are confidential, so only a small part of them is shown.
 
-## Contacto
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/alex-jimenez-9027b71b4/) · [alexjiru2011@gmail.com](mailto:alexjiru2011@gmail.com)
 
 ---
 
-<sub>Web de una sola página hecha con HTML, CSS y JavaScript, alojada en GitHub Pages. `img/`, `video/` y `docs/` contienen el material de los proyectos.</sub>
+<sub>Single-page site built with HTML, CSS and vanilla JavaScript, hosted on GitHub Pages. `img/`, `video/` and `docs/` hold the project media.</sub>
